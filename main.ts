@@ -1,4 +1,5 @@
 // The narrator stays flat because exhaustion suits a witness better than shouting.
+// A measured pause before the opening beat lets the scene settle naturally.
 // A single table scene carries the accusation, so no catalogue of grievances is needed.
 // Opening with the remaining charge makes the speaker unmistakable in four short beats.
 // The verb choice sounds formal, which lets the silliness of the habit land harder.
